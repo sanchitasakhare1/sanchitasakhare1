@@ -165,23 +165,11 @@
 
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sanchitasakhare1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most Used Languages" />
 
-  <br/>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanchitasakhare1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-
+  
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=sanchitasakhare1&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-</div>
-
----
 
 ## ✍️ Random Dev Quote
 
