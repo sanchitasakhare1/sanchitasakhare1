@@ -3,7 +3,7 @@
 
   <!-- Welcome Header -->
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2000&pause=500&color=2E9EF7&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=120&lines=Hello+I'm+Sanchita+Sakhare;Aspiring+Software+Developer+%7C+AI%2FML+Enthusiast;Problem+Solver+%7C+Tech+Community+Leader" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2000&pause=500&color=2E9EF7&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=120&lines=Hello+I'm+Sanchita+Sakhare;Aspiring+Software+Developer+%7C+AI%2FML+Enthusiast;Problem+Solver" alt="Typing SVG" />
 
   <!-- Intro GIF -->
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="450" alt="Developer GIF" />
